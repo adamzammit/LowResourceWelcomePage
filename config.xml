@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config>
+    <metadata>
+        <name>LowResourceWelcomePage</name>
+        <type>plugin</type>
+        <creationDate>2026-03-03</creationDate>
+        <lastUpdate>2026-05-03</lastUpdate>
+        <author>Adam Zammit</author>
+        <authorUrl>https://acspri.org.au/</authorUrl>
+        <supportUrl>https://acspri.org.au/</supportUrl>
+        <version>1.0.0</version>
+        <license>GNU General Public License v3.0</license>
+        <description><![CDATA[Provide a URL that acts as a replacement welcome page. Welcome page content is displayed, but a new session isn't created until the user clicks "Next", avoiding a resource spike when initially visiting the invitation link. Adds a new token: LOWRESOURCESURVEYURL to email template.]]></description>
+    </metadata>
+    <compatibility>
+        <version>6.0</version>
+    </compatibility>
+</config>
